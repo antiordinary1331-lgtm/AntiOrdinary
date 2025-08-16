@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anti Ordinary — Music Label</title>
+
+    <!-- Fonts + CSS -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- ✅ Favicon (browser tab logo) -->
+    <link rel="icon" type="image/png" href="2.png">
+    <link rel="2.png" href="2.png">
+</head>
+
+<body>
+    <canvas id="bgFX" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+        <nav class="nav">
+            <!-- ✅ Navbar logo -->
+            <a class="brand" href="#top">
+                <img src="2.png" alt="Anti Ordinary Logo" style="height:40px;">
+            </a>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#artists">Artists</a>
+                <a href="#socials">Socials</a>
+            </div>
+        </nav>
+
+        <section id="top" class="hero">
+            <h1 class="glow">Anti Ordinary</h1>
+            <p class="tag">Music Label • Bold • Unfiltered • Genre-bending</p>
+            <p class="bio">
+                Anti Ordinary — Redefining the rules, one sound at a time. <strong>Bold. Unfiltered.
+                    Genre-bending.</strong>
+                Anti Ordinary isn’t just a production, it’s a movement. For the artists who don’t fit in, and never
+                wanted to.
+            </p>
+            <a href="#artists" class="cta">Meet the Artists</a>
+        </section>
+    </header>
+
+    <main>
+        <section id="about" class="about section reveal">
+            <h2>About the Label</h2>
+            <p>
+                We champion sounds that don’t fit the mold. Anti Ordinary is a home for innovators who blur lines,
+                break rules, and push culture forward.
+            </p>
+        </section>
+
+        <section id="artists" class="artists section">
+            <h2 class="reveal">Our Artists</h2>
+
+            <div class="cards">
+                <!-- SHXWN -->
+                <article class="card reveal">
+                    <div class="card-media">
+                        <img src="WhatsApp Image 2025-08-16 at 08.57.33_ec578f97.jpg" alt="Shxwn artist photo" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Shxwn</h3>
+                        <p>Unique sound, breaking all barriers of creativity.</p>
+                        <audio class="player" controls preload="none">
+                            <source src="pain & tears.mp3" type="audio/mpeg" />
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </article>
+
+                <!-- ISEH -->
+                <article class="card reveal">
+                    <div class="card-media">
+                        <img src="iseh.jpg" alt="Iseh artist photo" />
+                    </div>
+                    <div class="card-body">
+                        <h3>Iseh</h3>
+                        <p>Fresh energy, fearless expression in every track.</p>
+                        <audio class="player" controls preload="none">
+                            <source src="ont lie.mp3" type="audio/mpeg" />
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- ✅ Social Media Section -->
+    <section id="socials" class="section reveal" style="text-align:center;">
+        <h2>Follow Us</h2>
+        <p>Stay connected with Anti Ordinary and our artists.</p>
+        <div class="social-links">
+            <!-- Replace # with your links -->
+            <a href="https://www.instagram.com/shxwnao/" target="_blank">Instagram</a> |
+            <a href="https://x.com/NPlinth" target="_blank">Twitter</a> |
+            <a href="https://www.tiktok.com/@antiordinary3113" target="_blank">TikTok</a> |
+            <a href="https://www.youtube.com/@AntiOrdinaryMUSIC" target="_blank">YouTube</a> |
+            <a href="https://open.spotify.com/artist/6clqvKeeKU4kqoNVq3Wkcr?si=lYojEJ-VRt2RUth7k7WGDg" target="_blank">Spotify</a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Anti Ordinary — Music without limits</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
